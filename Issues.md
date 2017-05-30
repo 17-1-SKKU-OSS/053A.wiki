@@ -6,9 +6,9 @@
 
 ## Projects
 > * CDDA UI Revamp  
-A project with the following goals:  
-** Consolidate all UI related code in one area to help improve consistency  
-** Make an "Active Context" system  
+> A project with the following goals:  
+> ** Consolidate all UI related code in one area to help improve consistency  
+> ** Make an "Active Context" system  
 
 > * Translation Issues  
 Updated on Mar 27  
