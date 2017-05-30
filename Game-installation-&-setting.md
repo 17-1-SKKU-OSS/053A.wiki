@@ -13,6 +13,7 @@
 게임 실행
 
 <a href="http://imgur.com/r9UH2TO"><img src="http://i.imgur.com/r9UH2TO.png" title="source: imgur.com" /></a>
+
 게임의 메인화면
 
 <a href="http://imgur.com/azUyWBm"><img src="http://i.imgur.com/azUyWBm.png" title="source: imgur.com" /></a>
