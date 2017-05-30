@@ -1,9 +1,9 @@
 # Welcome to the 053A wiki!
 
-##Main Theme
+## Main Theme
 Cataclysm-DDA
 
-##Team members
-*2011314413 구동환
-*2015312521 노해찬
-*2016313857 손희관
+## Team members
+* 2011314413 구동환
+* 2015312521 노해찬
+* 2016313857 손희관
