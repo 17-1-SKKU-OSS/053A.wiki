@@ -41,28 +41,28 @@ Burn down blocker bugs and release 0.D Issues roughly bucketed by difficulty, I 
 > https://github.com/CleverRaven/Cataclysm-DDA/projects/2  
 0.D Release를 위한 bug fix 중 easy issues에 대한 정리 내용 
 
-* CleverRaven/Cataclysm-DDA#20811  
+> * CleverRaven/Cataclysm-DDA#20811  
 Talk to people at an other Z-level  
 현재 플레이어와 다른 z축 좌표에 위치한 (= 다른 층에 있는) NPC와 대화할 수 있는 것이 현실적이지 않음을 지적한 이슈.  
 
-* CleverRaven/Cataclysm-DDA#14123  
+> * CleverRaven/Cataclysm-DDA#14123  
 Add noise reduction between experimental z-level floors  
 Z축 좌표가 다른 곳에서 들리는 소음이 작아져야함을 지적한 이슈.  
 
-* CleverRaven/Cataclysm-DDA#20400  
+> * CleverRaven/Cataclysm-DDA#20400  
 boarding up half-smashed window results in fixed window instead of boarded up  
 반 깨진 창문을 보강하였을 때 생기는 문제.  
 
-* CleverRaven/Cataclysm-DDA#17761  
+> * CleverRaven/Cataclysm-DDA#17761  
 Cancelling shot with Bow stores arrow in inventory instead of Quiver  
 활을 장전했다가 풀었을 때 화살집에 화살이 들어가는게 아닌 일반 인벤토리로 들어가는 버그.  
 
-* CleverRaven/Cataclysm-DDA#19977  
+> * CleverRaven/Cataclysm-DDA#19977  
 Hostile NPCs can see (and shoot) you at all times in the dark  
 적대적인 NPC가 어두운 곳에서 플레이어를 인식 하는 문제.  
 (다른 나이트 비전이나 높은 인지 능력이 없음에도 불구하고.)  
 
-* CleverRaven/Cataclysm-DDA#20718  
+> * CleverRaven/Cataclysm-DDA#20718  
 Excessive waste when chopping trees or logs to planks.  
 통나무를 해체했을때 너무 많은 목재가 나오는 문제.  
 목재 수량은 건축 스킬이나 사용하는 도구에 의하여 달라져야 한다.  
