@@ -1,4 +1,14 @@
+# Game installation & setting
 
+## Game installation
+
+### Tile version building issues
+
+* Cataclysm-DDA Launcher exists for Windows OS.
+* For Linux, users need to make file by own.
+* Needs some pre-installations
+
+### Steps for building Tile version
 
 <a href="http://imgur.com/zQekkBJ"><img src="http://i.imgur.com/zQekkBJ.png" title="source: imgur.com" /></a>
 먼저 터미널로 git을 설치
