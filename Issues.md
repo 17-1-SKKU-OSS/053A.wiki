@@ -5,12 +5,10 @@
 * Our goal is to find out at least one issue that we can work on, and try to figure out the solution
 
 ## Projects
-> * CDDA UI Revamp
-> A project with the following goals:
-
-A) Consolidate all UI related code in one area to help improve consistency
-
-B) Make an "Active Context" system
+> * CDDA UI Revamp  
+> A project with the following goals:  
+> ** Consolidate all UI related code in one area to help improve consistency  
+> ** Make an "Active Context" system  
 Translation Issues
 Updated on Mar 27
 Issues that prevent translators from being able to translate aspects of the game, or prevent the game from displaying translated text properly.
