@@ -18,3 +18,12 @@
 
 
 <a href="http://imgur.com/r9UH2TO"><img src="http://i.imgur.com/r9UH2TO.png" title="source: imgur.com" /></a>
+
+
+
+<a href="http://imgur.com/azUyWBm"><img src="http://i.imgur.com/azUyWBm.png" title="source: imgur.com" /></a>
+
+
+<a href="http://imgur.com/rg8Vu9u"><img src="http://i.imgur.com/rg8Vu9u.png" title="source: imgur.com" /></a>
+
+<a href="http://imgur.com/1G1751n"><img src="http://i.imgur.com/1G1751n.png" title="source: imgur.com" /></a>
