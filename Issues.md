@@ -1,7 +1,7 @@
 # Projects on Cataclysm-DDA
 
-## our goal
-* There are plenty of projects and sub-issues on Cataclysm-DDA
+## Our goal
+> * There are plenty of projects and sub-issues on Cataclysm-DDA
 * Our goal is to find out at least one issue that we can work on, and try to figure out the solution
 
 ## Projects
