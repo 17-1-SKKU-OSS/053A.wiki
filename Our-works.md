@@ -18,7 +18,19 @@
 
 > * 테스트 과정
 ![](http://i.imgur.com/f2IpyJG.png)
-> 시야에 NPC가 들어왔을 때 대화 성립 여부
+> 시야에 NPC가 들어왔을 때 대화 가능 여부.
+
+![](http://i.imgur.com/byZVFU8.png)
+> 시야에 NPC가 들어오지 않았을 때 대화 가능 여부.
+
+![](http://i.imgur.com/jgWT1DG.png)
+![](http://i.imgur.com/CPiJdpX.png)
+> Overmap 좌표가 z축이 변경 될 때의 좌표와 동일할 때 대화 가능 여부.
+
+![](http://i.imgur.com/skmx9wn.png)
+![](http://i.imgur.com/AsT6689.png)
+> Overmap 좌표가 z축이 변경 될 대의 좌표와 다를 때 대화 가능 여부.
+
 > * 테스트 결과
 > 1) 실제 z값에 관계없이(위치한 층에 관계없이) 대화가 성립이 되는지 여부.  
 >    1) 월드맵 생성시 Experimental Z-level 옵션 설정시 대화 성립.
