@@ -1,10 +1,12 @@
 ## Chosen Issue
 * Talk to people at an other Z-level
 
+
 ## Steps
 * Find the condition when the given problem occurs.
 * Test all the possible cases to find out the main point to fix.
 * Discuss the way to fix the problem.
+
 
 ## Test
 > * NPC와 대화 가능 범위
@@ -48,3 +50,16 @@
 
 
 ## Conclusion
+> * 장기적인 관점
+> 1) 현재 대화 성립 및 npce가 아닌 creature에 대한 sound 측정 방식이 모두 시야 범위에 의존하고 있음.
+>    1) 별도의 변수 및 함수를 설정할 필요성이 있음.
+>    2) 
+> 2) 대화 시도 성립과 소리 인식 영역이 서로 다른 문제인지 판단할 필요가 있음.
+>    1) NPC에 대한 대화 시도는 시야 범위 내에 NPC가 존재할 때만 가능, 이라 하여도 큰 무리가 없음.
+>    2) 대화 시도는 대상에 대한 인지를 전제로 할 뿐, 소리가 닿는 영역의 존재 여부는 중요치 않음. 이 때 인지 가능성을 시야 범위 조건으로 설정하는 것은 게임 환경에서 현실적인 조건이라고 볼 수 있음.
+>    3) 하지만 YELL 등의 행동을 통한 비 NPC creature, hordes의 어그로 관리와 같은 경우 소리가 닿는 영역에 대한 새로운 조건 설정이 필요.
+>
+> * 단기적인 관점
+> 1) 시야 범위가 밖에 대한 대화 시도가 성립하지 않는 것에 기초하여, z레벨이 다를 경우 시야 범위 바깥으로 인식하도록 설정
+>    1) player.cpp 의 player::sees 함수에서 if(critter.is_npc() && critter.posz()!=player.posz()) return false; 구문을 추가하여 z레벨이 다를 때 시야 범위 바깥으로 인식하게 만들기
+>    2) 
