@@ -81,7 +81,7 @@ considering player can talk to NPC when player can see him.
 
 ### Contributor의 피드백
 * 원문  
-> If you want to special case it like that, special case it in the talk function.
+> If you want to special case it like that, special case it in the talk function.  
 Making NPCs invisible while not on eye level despite monsters and terrain being visible will introduce many more oddities.
 
 * 의미
