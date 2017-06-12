@@ -32,7 +32,7 @@
 
 ![](http://i.imgur.com/skmx9wn.png)
 ![](http://i.imgur.com/AsT6689.png)
-> Overmap 좌표가 z축이 변경 될 대의 좌표와 다를 때 대화 가능 여부.
+> Overmap 좌표가 z축이 변경 될 때의 좌표와 다를 때 대화 가능 여부.
 
 ## Test Result
 > 1) 실제 z값에 관계없이(위치한 층에 관계없이) 대화가 성립이 되는지 여부.  
