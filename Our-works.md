@@ -66,9 +66,29 @@
 >    3) Pull-request 시도.
 
 ## Pull-request 시도 결과
-### Pull request 주소
+### Pull-request 주소
 > https://github.com/CleverRaven/Cataclysm-DDA/pull/21218
->
+
+### Pull-request comment
+> it is a simple solution that makes player cannot see NPC when z-coordinate is different,  
+considering player can talk to NPC when player can see him.  
+
+> This may be a makeshift solution, so anytime the better solution came out, ( e.g. the sound path finding   algorithm in #20811 ) it can be replaced.
+
+> 이 수정 사항은 플레이어가 NPC를 볼 수 있을때 대화를 걸 수 있음을 고려하여, z축이 다르면 플레이어가 NPC를 볼 수 없게 만드는 간단한 해결책 입니다.
+
+> 이건 임시적인 해결책이 될 수 있고, 그러므로 더 나은 해결책이 나오면 언제든지 대체 될 수 있을 것 입니다. ( 예를 들어, #20811에서 설명된 소리 길 찾기 알고리즘)
+
 ### Contributor의 피드백
-> * 원문
-> 
+* 원문  
+> If you want to special case it like that, special case it in the talk function.
+Making NPCs invisible while not on eye level despite monsters and terrain being visible will introduce many more oddities.
+
+* 의미
+> If you want to special case it like that, special case it in the talk function.
+
+> Player::sees 항목이 아닌 대화 함수 내에서 수정을 가하라는 뜻으로 해석됨.
+
+> Making NPCs invisible while not on eye level despite monsters and terrain being visible will introduce many more oddities.
+
+> 그렇지 않고 Player::sees 항목에서 수정을 가한다면, z축이 다른 몬스터와 지형은 보이면서, z축이 다른 NPC는 보이지 않는 것이 괴상함을 불러 일으킬 수 있다.
