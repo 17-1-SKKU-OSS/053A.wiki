@@ -68,3 +68,9 @@
 ## Pull-request 시도 결과
 ### Pull request 주소
 > https://github.com/CleverRaven/Cataclysm-DDA/pull/21218
+>
+### Contributor의 피드백
+> * 원문
+
+>If you want to special case it like that, special case it in the talk function.
+Making NPCs invisible while not on eye level despite monsters and terrain being visible will introduce many more oddities.
