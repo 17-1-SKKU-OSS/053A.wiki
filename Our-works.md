@@ -66,8 +66,9 @@
     if(critter.is_npc() && critter.posz()!=posz())
         return false;
 
->    구문을 추가하여 z레벨이 다를 때 시야 범위 바깥으로 인식하게 만들기  
->    2) 해당 함수를 추가하여 다른 z레벨에 대한 hard restriction을 적용하였음.  
+>    구문을 추가하여 z레벨이 다를 때 시야 범위 바깥으로 인식하게 만들기
+>
+>    2) 해당 함수를 추가하여 다른 z레벨에 대한 hard restriction을 적용하였음.
 >    3) Pull-request 시도.
 
 ## Pull-request 시도 결과
