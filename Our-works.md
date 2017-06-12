@@ -61,7 +61,10 @@
 >
 > * 단기적인 관점
 > 1) 시야 범위가 밖에 대한 대화 시도가 성립하지 않는 것에 기초하여, z레벨이 다를 경우 시야 범위 바깥으로 인식하도록 설정
->    1) player.cpp 의 player::sees 함수에서 if(critter.is_npc() && critter.posz()!=posz()) return false; 구문을 추가하여 z레벨이 다를 때 시야 범위 바깥으로 인식하게 만들기
+>    1) player.cpp 의 player::sees 함수에서 
+    if(critter.is_npc() && critter.posz()!=posz())
+        return false; 
+>    구문을 추가하여 z레벨이 다를 때 시야 범위 바깥으로 인식하게 만들기
 >    2) 해당 함수를 추가하여 다른 z레벨에 대한 hard restriction을 적용하였음.
 >    3) Pull-request 시도.
 
@@ -71,6 +74,4 @@
 >
 ### Contributor의 피드백
 > * 원문
-
->If you want to special case it like that, special case it in the talk function.
-Making NPCs invisible while not on eye level despite monsters and terrain being visible will introduce many more oddities.
+> 
