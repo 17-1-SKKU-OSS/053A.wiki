@@ -67,4 +67,4 @@
 
 ## Pull-request 시도 결과
 > * Pull request 주소
-> * https://github.com/CleverRaven/Cataclysm-DDA/pull/21218
+> https://github.com/CleverRaven/Cataclysm-DDA/pull/21218
