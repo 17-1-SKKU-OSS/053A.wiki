@@ -61,14 +61,9 @@
 >
 > * 단기적인 관점
 > 1) 시야 범위가 밖에 대한 대화 시도가 성립하지 않는 것에 기초하여, z레벨이 다를 경우 시야 범위 바깥으로 인식하도록 설정
->   1) player.cpp 의 player::sees 함수에서  
->
-    if(critter.is_npc() && critter.posz()!=posz())
-        return false;
->
->   구문을 추가하여 z레벨이 다를 때 시야 범위 바깥으로 인식하게 만들기  
->   2) 해당 함수를 추가하여 다른 z레벨에 대한 hard restriction을 적용하였음.  
->   3) Pull-request 시도.
+>    1) player.cpp 의 player::sees 함수에서 if(critter.is_npc() && critter.posz()!=posz()) return false; 구문을 추가하여 z레벨이 다를 때 시야 범위 바깥으로 인식하게 만들기
+>    2) 해당 함수를 추가하여 다른 z레벨에 대한 hard restriction을 적용하였음.  
+>    3) Pull-request 시도.
 
 ## Pull-request 시도 결과
 ### Pull request 주소
