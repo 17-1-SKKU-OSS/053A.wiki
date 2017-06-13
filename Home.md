@@ -1,7 +1,8 @@
 # Welcome to the 053A wiki!
 
 ## Main Theme
-Cataclysm-DDA
+* Cataclysm-DDA
+* Solving minor issues on 0.D release
 
 ## Team members
 * 2011314413 구동환
